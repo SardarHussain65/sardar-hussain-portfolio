@@ -1,6 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { nav, site } from "@/data/site";
+import { services } from "@/data/services";
 import { ArrowUpRight } from "lucide-react";
 
 const socials = [
@@ -34,13 +36,31 @@ export function Footer() {
           </a>
         </div>
 
-        <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-5">
           <div>
             <p className="text-sm font-medium">{site.name}</p>
             <p className="mt-2 max-w-xs text-sm font-medium leading-relaxed text-foreground">
               {site.title} at {site.company}. {site.location}.
             </p>
           </div>
+
+          <nav aria-label="Specialties">
+            <p className="font-mono text-[11px] uppercase tracking-widest text-text-muted">
+              Specialties
+            </p>
+            <ul className="mt-4 space-y-2">
+              {services.map((service) => (
+                <li key={service.slug}>
+                  <Link
+                    href={`/services/${service.slug}`}
+                    className="text-sm text-foreground transition-colors duration-[var(--duration-fast)] ease-entrance hover:text-mint-text"
+                  >
+                    {service.shortLabel}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
           <nav aria-label="Footer">
             <p className="font-mono text-[11px] uppercase tracking-widest text-text-muted">
@@ -119,7 +139,13 @@ export function Footer() {
 
         <div className="flex flex-col gap-2 border-t border-border-subtle pt-6 text-xs text-text-muted sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {year} {site.name}. All rights reserved.
+            © {year} {site.name}. All rights reserved. ·{" "}
+            <Link
+              href="/privacy-policy"
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              Privacy Policy
+            </Link>
           </p>
           <p className="font-mono">{site.appsShipped} production apps · 60 FPS target</p>
         </div>

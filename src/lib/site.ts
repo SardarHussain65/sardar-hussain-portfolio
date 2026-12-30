@@ -35,17 +35,22 @@ export const siteConfig = {
   /**
    * The home page's `<title>`: the brand + what it is, ≤ 60 characters
    */
-  title: "Sardar Hussain — React Native & Mobile App Developer",
+  title: "Sardar Hussain — React Native, Smart TV & AI Developer",
   /** 120–160 characters, from the site's own copy (the hero's lead line). */
-  description: "Experienced React Native and Smart TV developer building fast, production-ready apps for iOS, Android, Roku, and modern full-stack platforms.",
-  /** 5–8 phrases from the copy. */
+  description:
+    "React Native, Mobile, React & Smart TV app developer (Roku, Android TV, Tizen, webOS) and AI implementer building fast iOS, Android, TV & full-stack apps.",
+  /** Targeted phrases matching the site's core specialties. */
   keywords: [
     "Sardar Hussain",
     "React Native Developer",
     "Mobile App Developer",
-    "Smart TV Developer",
-    "Roku Developer",
-    "Full Stack Mobile Developer"
+    "React Developer",
+    "Smart TV App Developer",
+    "TV App Maker",
+    "Roku BrightScript Developer",
+    "AI Integration Developer",
+    "AI Implementer",
+    "Full-Stack Mobile Developer",
   ],
   /**
    * Public origin, no trailing slash.

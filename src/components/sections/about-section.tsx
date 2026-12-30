@@ -53,14 +53,15 @@ export function AboutSection() {
             </h2>
 
             <p className="mt-3.5 sm:mt-5 text-sm sm:text-base text-foreground font-medium leading-relaxed">
-              I am a mobile developer specializing in high-quality React Native apps,
-              Smart TV platforms (Roku, Android TV & LG webOS), and full-stack web architectures.
+              I am a React Native and React developer specializing in production iOS &amp; Android
+              mobile apps, Smart TV platforms (Roku, Android TV, Samsung Tizen &amp; LG webOS),
+              and practical AI implementations.
             </p>
 
             <p className="mt-3 sm:mt-4 text-xs sm:text-sm text-foreground font-medium leading-relaxed">
-              From real-time GPS ride tracking with Mapbox to smooth video streaming pipelines
-              and secure Stripe payments, I care about clean code, battery efficiency, and apps
-              that never freeze or crash.
+              From real-time GPS ride tracking with Mapbox and Stripe payments to smooth HLS
+              video streaming and LLM-powered AI assistants (LangChain, OpenAI &amp; MCP), I build
+              reliable products with clean code and zero lag.
             </p>
 
             <div className="mt-6 sm:mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">

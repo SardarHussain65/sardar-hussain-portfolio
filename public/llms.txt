@@ -1,0 +1,23 @@
+# Sardar Hussain — React Native, Mobile, React, Smart TV & AI Developer
+
+> Portfolio and engineering profile of Sardar Hussain, a React Native, Mobile App, React/Next.js, Smart TV (Roku BrightScript, Android TV, Samsung Tizen, LG webOS), and AI Integration Developer based in Rawalpindi/Islamabad, Pakistan (available globally for remote roles and projects).
+
+## Core Specialties
+- [React Native & Mobile App Developer](https://sardarhussain.me/services/react-native-mobile-developer): Cross-platform iOS & Android apps at 60 FPS with Expo SDK 52+, TypeScript, Reanimated, MMKV, Mapbox, Socket.IO, Stripe PaymentSheet, and EAS Build store publishing.
+- [Smart TV App Developer](https://sardarhussain.me/services/smart-tv-app-developer): Connected TV & streaming apps for Roku (native BrightScript), Android TV, Samsung Tizen, and LG webOS with HLS playback and D-pad spatial navigation.
+- [React & Next.js Full-Stack Developer](https://sardarhussain.me/services/react-nextjs-developer): Fast SEO-ready React & Next.js web apps, admin portals, and Node.js, Express, FastAPI, PostgreSQL & Redis backends.
+- [AI Implementer & AI Integration Developer](https://sardarhussain.me/services/ai-integration-developer): Practical AI chat, LangChain, LangGraph, OpenAI API, Vector Embeddings, and Model Context Protocol (MCP) integrations in mobile and web apps.
+
+## Shipped Production Case Studies
+- [ApnaUstad](https://sardarhussain.me/projects/apnaustad): On-demand home services marketplace built solo (React Native customer & worker app, Node.js/PostgreSQL API, Socket.IO live GPS, React admin portal). Live at https://apnaustad.app/
+- [Ayy Ride](https://sardarhussain.me/projects/ayy): Ride-hailing passenger & driver mobile apps with Mapbox navigation, live Socket.IO tracking, and Stripe payments.
+- [Duplex TV](https://sardarhussain.me/projects/duplex): Smart TV video streaming & IPTV app across Roku BrightScript, Android TV, Samsung Tizen, and LG webOS.
+- [Mashrab-e-Hamdania](https://sardarhussain.me/projects/hamdania): Offline-first mobile app and audio streaming player rated 5.0 stars on Google Play.
+- [Vena AI](https://sardarhussain.me/projects/vena): AI-guided healthcare symptom assistant and nearby clinic discovery mobile app.
+- [QBox Smart Locker](https://sardarhussain.me/projects/qbox): Contactless IoT smart locker mobile app with QR unlocking and role-based workflows.
+
+## Contact
+- Website: https://sardarhussain.me
+- Email: sardar.dev.pk@gmail.com
+- GitHub: https://github.com/SardarHussain65
+- LinkedIn: https://www.linkedin.com/in/sardar-hussain-dev/

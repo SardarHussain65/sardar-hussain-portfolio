@@ -58,11 +58,11 @@ export function HeroSection({ currentMode, onModeChange }: HeroSectionProps) {
           <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-400 animate-pulse" />
           <span className="whitespace-nowrap">React Native</span>
           <span aria-hidden className="text-purple-300/50">·</span>
-          <span className="whitespace-nowrap">iOS & Android</span>
+          <span className="whitespace-nowrap">React &amp; Next.js</span>
           <span aria-hidden className="text-purple-300/50">·</span>
           <span className="whitespace-nowrap">Smart TV Apps</span>
           <span aria-hidden className="text-purple-300/50">·</span>
-          <span className="whitespace-nowrap">Full-Stack Systems</span>
+          <span className="whitespace-nowrap">AI Integration</span>
         </div>
 
         {/* Subtext */}

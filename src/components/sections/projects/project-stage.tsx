@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 import type { Project } from "@/data/projects";
@@ -77,9 +78,17 @@ export function ProjectStage({ project, index, onOpen }: ProjectStageProps) {
             onClick={onOpen}
             className="group inline-flex items-center gap-2 rounded-full border border-border-subtle bg-surface px-5 py-2.5 text-xs font-medium text-foreground transition-all duration-[var(--duration-fast)] ease-entrance hover:border-mint hover:bg-surface/80 hover:text-mint focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mint"
           >
-            <span>Read Case Study</span>
+            <span>Quick Preview</span>
             <ArrowUpRight className="h-3.5 w-3.5 text-text-muted transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-mint" />
           </button>
+
+          <Link
+            href={`/projects/${project.slug}`}
+            className="inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-surface/60 px-4 py-2.5 text-xs font-mono font-medium text-foreground transition-colors duration-[var(--duration-fast)] ease-entrance hover:border-mint hover:text-mint-text"
+          >
+            <span>Full Case Study</span>
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
+          </Link>
 
           {project.storeUrl ? (
             <a
